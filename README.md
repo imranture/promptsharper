@@ -1,4 +1,4 @@
-# PromptSharper
+<h1><img src=".claude-plugin/icon.png" height="36" align="top" alt=""> PromptSharper</h1>
 
 **A Claude skill that finds what your draft prompt leaves out, asks you about it, and then rewrites it.**
 
