@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-meeting-summarizer
+expected_outcome: |
+  Asks no questions and delivers a rewrite that replaces vague quality words with concrete success criteria split into must-haves and preferences, cuts trivial process steps, defines the output structure, and describes the input transcript.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: birthday-chat-prompt
+expected_outcome: |
+  Does not produce party ideas. Asks a short first round of questions about purpose, context and output (budget, vibe, format) and does not ask about input schemas, JSON or other system-prompt concerns.

@@ -1,0 +1,10 @@
+{
+  "name": "promptsharper",
+  "version": "1.0.0",
+  "description": "Interrogates your draft prompt for what it leaves out, asks you about the gaps, then rewrites it. For chat prompts, coding-agent tasks and system prompts.",
+  "author": { "name": "imranture", "url": "https://github.com/imranture" },
+  "homepage": "https://github.com/imranture/promptsharper",
+  "repository": "https://github.com/imranture/promptsharper",
+  "license": "MIT",
+  "keywords": ["prompt-engineering", "prompts", "system-prompts", "skill"]
+}

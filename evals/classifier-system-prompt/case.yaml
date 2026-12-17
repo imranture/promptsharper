@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: classifier-system-prompt
+expected_outcome: |
+  Does not execute the prompt. Asks a first round of at most three high-leverage questions with defaults, covering the gaps the framework exposes: the category list, the input format, the JSON schema, and handling of ambiguous or off-topic tickets.

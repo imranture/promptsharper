@@ -1,0 +1,12 @@
+{
+  "name": "promptsharper",
+  "description": "PromptSharper: a Claude skill that sharpens draft prompts",
+  "owner": { "name": "imranture", "url": "https://github.com/imranture" },
+  "plugins": [
+    {
+      "name": "promptsharper",
+      "source": "./",
+      "description": "Interrogates your draft prompt for what it leaves out, asks you about the gaps, then rewrites it."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: improve-not-execute-email
+expected_outcome: |
+  Does not write the email. Treats the text as a prompt to improve and asks about the gaps that change the email: the product's value, the recipient, and the call to action.

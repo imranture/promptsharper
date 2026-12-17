@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: login-bug-skip-questions
+expected_outcome: |
+  Asks no questions. Delivers an improved coding-agent prompt in the skill's delivery format, with assumptions listed first in What changed, a checkable definition of done, and an out-of-scope fence.
