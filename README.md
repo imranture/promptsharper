@@ -77,7 +77,7 @@ Paste a draft prompt and ask Claude to improve it. Any of these will do:
 - "Improve this prompt: …"
 - "Why isn't this system prompt working? …"
 - "Turn this into a system prompt: …"
-- A pasted draft prompt with no explanation
+- A pasted draft with one word of intent, like "improve:" or "sharpen this:"
 
 In Claude Code you can also call it directly with `/promptsharper:promptsharper`.
 
