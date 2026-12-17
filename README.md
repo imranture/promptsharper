@@ -4,11 +4,19 @@
 
 Most bad AI output comes from a prompt that left something unsaid: who the answer is for, what format it should take, what counts as good, what to do with an awkward input. PromptSharper reads your draft the way a careful reviewer would, asks only about the gaps that would change the result, and then writes a prompt that leaves the model far less to guess.
 
-It works for one-off chat prompts, coding-agent tasks (Claude Code, Cursor, Codex) and reusable system prompts.
+It works for one-off chat prompts, task prompts for coding agents like Claude Code, Cursor or Codex, and reusable system prompts.
 
 ## Before and after
 
-**Draft system prompt:**
+### A vague meeting-summary prompt
+
+![Before and after: four vague phrases from a meeting-summary prompt, each paired with PromptSharper's fix](assets/before-after.png)
+
+*The after lines are simplified from the full rewrite.*
+
+### A system prompt that shouts
+
+**Draft:**
 
 > You are RecipeBot, the world's best chef AI. You MUST ALWAYS answer only about recipes. NEVER talk about anything else. You MUST ALWAYS list ingredients. NEVER forget the steps. Don't be verbose. Don't use complicated words. Don't give medical or diet advice. ALWAYS be friendly!!!
 
@@ -20,7 +28,11 @@ It works for one-off chat prompts, coding-agent tasks (Claude Code, Cursor, Code
 - Turned "list ingredients, don't forget the steps" into an exact recipe template.
 - Made "not verbose" concrete: a word target and a "say X, not Y" example.
 
-See the full reply in [`examples/recipe-bot-system-prompt.md`](examples/recipe-bot-system-prompt.md), plus [a question round on a chat prompt](examples/birthday-chat-prompt.md) and [a pipeline prompt with drifting terms](examples/review-tagger-system-prompt.md).
+### More examples
+
+- [The full RecipeBot reply](examples/recipe-bot-system-prompt.md)
+- [A question round on a chat prompt](examples/birthday-chat-prompt.md)
+- [A pipeline prompt with drifting terms](examples/review-tagger-system-prompt.md)
 
 ## How it works
 
